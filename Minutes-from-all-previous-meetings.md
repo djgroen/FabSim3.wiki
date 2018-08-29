@@ -1,0 +1,20 @@
+# 29-08-2018
+
+## Notes
+* CWI added an AUC on stochastic collocation, but no other major new requirements have emerged.
+* EasyVVUQ created a parameter sweep “UQP”, tested with toy model.
+## Decisions
+* Derek to again make proper minutes going forward.
+* Dev Team will not be split: instead we keep Chris on standby for the time being to keep the size constrained (Chris, let us know if you do want to perform active development).
+* Meetings to move from Skype to WebEx, for better reliability. Time remains the same (Every other Wednesday at 12:45 BST/13:45 CEST).
+## Actions (Deadline = date of next meeting)
+* Derek to prune/finalize open GitHub issues.
+* Vytautas to set up basic CI (with Paul).
+* Paul to set up basic pytest suite (with Vytas).
+* Derek to meet with Robin to discuss integration with Easyvvuq on 12/9.
+* Derek and Robbie to implement ensemble executions, being able to run a subset, and more if needed, OR a way of collating the results and linking it back. (testable version by 20th September)
+* Derek to make a FabSim3 design doc in preparation for the M3 release.
+* Peter + new Admin to make a Doodle poll for a face-to-face meeting in mid October (at Brunel or UCL).
+* Peter + new Admin to set up a recurring Webex time slot for subsequent meetings.
+## Goals
+* Software M3 release to be done on September 20th (will make a corresponding milestone).
