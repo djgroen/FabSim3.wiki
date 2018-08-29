@@ -4,4 +4,6 @@ This wiki is a project in progress, and more examples + troubleshooting tips sho
 
 [[Agenda for every dev team meeting]]
 
+[[Minutes from all previous meetings]]
+
 [[Troubleshooting FabSim3]]
