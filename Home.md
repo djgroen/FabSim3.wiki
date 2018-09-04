@@ -7,3 +7,5 @@ This wiki is a project in progress, and more examples + troubleshooting tips sho
 [[Minutes from all previous meetings]]
 
 [[Troubleshooting FabSim3]]
+
+[[FabSim3 Design Document]]
