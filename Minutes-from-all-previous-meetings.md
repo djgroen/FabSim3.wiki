@@ -1,3 +1,24 @@
+# 12-09-2018
+
+## Notes
+* An external user may collaborate with VECMA at an early stage (through David Wright @ UCL).
+* Vytautas and Peter are away this meeting, Paul attended partially due to internet problems.
+## Decisions
+* Face to Face meeting planned at 17-18 October in London. Programme to be determined, but we will aim for a 10AM-6PM schedule on the 17th, and a 10AM-4PM schedule on the 18th, so that Vytautas and Paul can manage the trip with just a 1-night stay if they wish to do so. The meeting will be mostly on doing development, with a 1-2 hour planning session towards the start. Dinner will be arranged by Apostolos on Day 1.
+* Robin to temporarily be put fully on Fast-Track VVUQ, to kickstart that team again after the summer holidays.
+* Design doc generally well received. Will need some extension but no fundamental revision.
+* Apostolos and Xuanye are invited to sit in on the meetings, when they wish to do so.
+## Actions (Deadline = date of next meeting)
+* Vytautas, Paul and Maxime to test the correct working of Travis-CI with FabSim3 (REQUIRED FOR RELEASE).
+* Vytautas, Paul and Maxime to test the correct working of pytest with FabSim3 and document it briefly (REQUIRED FOR RELEASE).
+* Robbie to make FabMD run_ensemble example (REQUIRED FOR RELEASE).
+* Derek to make FabDummy run_ensemble example (REQUIRED FOR RELEASE). 
+* Robbie to create a GitHub issue on how to program syntax error messages in typing fabsim commands.
+* Paul to create a GitHub issue documenting the difficulties he experiences in setting up FabSim3 on Bull systems.
+* Derek to finalize issue #38 and complete #42.
+## Goals
+* Software M3 release to be done on September **26th** (date may be moved forwards if requirements are met earlier).
+
 # 29-08-2018
 
 ## Notes
