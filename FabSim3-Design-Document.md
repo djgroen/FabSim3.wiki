@@ -8,6 +8,10 @@ FabSim3 is a software environment for automating complex computational research 
 * PyYaml
 * Fabric version 1 (Python 3 version)
 
+## Target architecture
+* Installation: any Linux or Mac-based desktop or laptop.
+* Execution host: any Linux or Mac-based machine, including clusters and supercomputers. Aim to support cloud infrastructures in the near future.
+
 ## Structure of the toolkit
 FabSim3 is structured around four building blocks, the base toolkit ('base/' directory), the backends providing additional infrastructure capabilities ('backends/' directory), the primitives providing VVUQ functionalities ('primitives/' directory) and the plugins that allow custom-made and complex functionalities that rely on the first three building blocks ('plugins/' directory).
 
