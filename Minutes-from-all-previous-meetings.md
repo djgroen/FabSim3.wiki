@@ -13,7 +13,7 @@
 * VECMAtk meeting schedule will be revised to have discussions in the morning, and work/dev in the afternoon (matching Peter's availability in mornings).
 * We will ensure to have two alpha users present (Diana from Brunel + 1 from UCL).
 ## Actions (Deadline = date of next meeting)
-* Derek to revise agenda.
+* Derek to revise agenda for next week's meeting.
 ## Goals
 * Software M6 release to be around the end of the year.
 * Make an earlier bugfix release once concerns from alpha users have been addressed.
