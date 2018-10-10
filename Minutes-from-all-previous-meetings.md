@@ -1,3 +1,27 @@
+# 10-10-2018
+
+## Notes
+* Several people absent today.
+* In regards to the User Testing Process, ideas to change it include:
+ * assign responsible devs.
+ * assign users to individual developers.
+ * increase frequency of testing.
+ * open up user list for free applicants.
+ * organize events to increase user uptake.
+* Question: have we addressed our first AUC?
+## Decisions
+* VECMAtk meeting schedule will be revised to have discussions in the morning, and work/dev in the afternoon (matching Peter's availability in mornings).
+* We will ensure to have two alpha users present (Diana from Brunel + 1 from UCL).
+## Actions (Deadline = date of next meeting)
+* Derek to revise agenda.
+## Goals
+* Software M6 release to be around the end of the year.
+* Make an earlier bugfix release once concerns from alpha users have been addressed.
+
+# 26-09-2018
+
+(no notes, as this meeting was exclusively release-oriented)
+
 # 12-09-2018
 
 ## Notes
