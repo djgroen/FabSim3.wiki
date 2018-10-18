@@ -11,3 +11,5 @@ This wiki is a project in progress, and more examples + troubleshooting tips sho
 [[FabSim3 Design Document]]
 
 [[Github Work Flow|https://guides.github.com/introduction/flow/]]
+
+python -m pytest tests/
