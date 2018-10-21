@@ -1,3 +1,51 @@
+# VECMAtk Dev Meeting (17 & 18 October)
+Based on the notes that Derek took:
+
+## Notes
+* AUCs can be addressed in different ways:
+ * May be addressed according to the developers (level 1)
+ * May be addressed according to the user/owner of the AUC (level 2)
+ * Addressed & evidence of production use within VECMA (level 3)
+ * Addressed & evidence of production use outside VECMA (level 4)
+ * Tested under the CI framework (+)
+* Feature requests include:
+ * Make VECMAtk sw installable using distutils (`pip3 install fabsim`)
+ * Add way more tests (we aim for one for every new function).
+
+## Decisions
+* Assign roles in the dev team as follows:
+ * Lead: Derek
+ * Testing Lead: Vytautas
+ * Release Managed M6: Apostolos (communications) + 1 person to be chosen.
+* Code reviewing will be decentralized, but updates should go via pull requests and branches.
+* Assign alpha users to individual developers (DG updated Google sheet for this).
+ * Devs need to raise an issue for every relevant interaction they have with alpha users.
+ * Every alpha user should define at least one AUC.
+ * Alpha users will perform a range of basic tests (stopping on errors/failures) and then try to address their own AUCs.
+* Prioritize user support (50%) over new features (20), robustness/testing (20) and integrations with other tools (10).
+* Add EasyVVUQ dev team to list (done now).
+
+## Actions
+* Address the Ensemble_UQ use case [lv 2]. (Maxime, Robin)
+* Rebrand FabMD to FabLAMMPS (Robbie)
+* Make a road map + progress report. (Derek + Xuanye)
+* Provide a document explaining the alpha user definition and processes.
+* Write a coding practice guideline:
+ * Favour in-program documentation over separate documents.
+* Resolve major issues raised by Alpha users:
+ * Make example documentation more complete.
+ * Ensure proper access to FabMD repo/code. (Robbie)
+ * Clearly articulate the selling points of FabSim3
+ * Katya's points:
+  * Enable use of FabSim on Cartesius.
+  * Clarification on how to set up directories for an ensemble of GROMACS production simulations within FabBioMD.  I am assuming it is similar to the namd_toy_model example, where the GROMACS run input files (which are passed to gmx mdrun) for an ensemble of production simulations are all placed in the sim_confs subdirectory, and everything else can be placed in the build subdirectory. Where would the output go? Would they all go in one subdirectory or would they be split into groups i.e. energy files, full trajectories, compressed trajectories, checkpoint files etc.. 
+  * A couple of examples of how to run common GROMACS analysis modules to extract important data from a group of trajectory/energy files simultaneously (if possible) For example gmx distance and gmx energy, both of which prompt the user to interactively select atom indexes and the desired output. 
+  * A guide on using FabSim for data processing. Say I have a series of bash scrips that I run sequentially, in order to get the data from each replica in the right shape for UQ. Due to the large size of these data files, these can take a long time to execute on my laptop. Is there way I can use FabSim to automate the execution of these scripts on a group of data files, on a remote host (e.g. ARCHER or Cartesius). 
+  * More documentation on using FabSim for UQ. Performing bootstrap error estimation on my data is another very time-consuming process, which I would prefer to perform on a remote host in a more automated fashion. 
+
+## Goals
+* See Roadmap document :).
+
 # 10-10-2018
 
 ## Notes
