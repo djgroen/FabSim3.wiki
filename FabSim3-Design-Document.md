@@ -3,6 +3,12 @@
 ## Definition
 FabSim3 is a software environment for automating complex computational research activities. In particular, it is focused on automating simulation-based workflows that rely on remote computational resources.
 
+### Added value of FabSim3
+* Enable remote execution of jobs on supercomputers.
+* Establish coupling between models using the workflow automation functionalities.
+* Organize input, output and environment information, creating a consistent log and making it possible to repeat/reproduce runs.
+* Providing support for ensemble calculations using a simple mechanism.
+
 ## Dependencies
 * Python 3.5 or later
 * PyYaml
