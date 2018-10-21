@@ -12,4 +12,6 @@ This wiki is a project in progress, and more examples + troubleshooting tips sho
 
 [[Github Work Flow|https://guides.github.com/introduction/flow/]]
 
-python -m pytest tests/
+## How to run the FabSim3 tests:
+Type
+`python -m pytest tests/`
