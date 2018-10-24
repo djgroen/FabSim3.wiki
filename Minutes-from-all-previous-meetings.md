@@ -9,17 +9,17 @@
 6. Coding practises and testing.
 7. AOB - PEP8 checker: https://pypi.org/project/pytest-pep8/
 
-
 ## Notes
 * AUC close to being met, only one issue remaining with machine-specific variables.
 
-
 ## Actions
-* Vytas to contact Jalal about alpha user testing
 * Derek and Robbie to arrange meeting with Katya.
 * Derek and Robbie consider the setup/design of a NAMD plugin to address Katya's comments.
 * Maxime to make example for FabSim3 to perform data processing (define AUC).
-* Vytas to raise a ticket for making a setup.py for FabSim3...
+* Vytas to make a wiki page for establishing coding and testing practices.
+* Vytas to introduce PEP8 checker, and fix the code accordingly.
+* Vytas to contact Jalal about alpha user testing.
+* Vytas to raise a ticket for making a setup.py for FabSim3.
 
 ## Actions (previous)
 * Address the Ensemble_UQ use case [lv 2]. (Maxime, Robin)
