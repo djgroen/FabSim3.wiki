@@ -1,6 +1,6 @@
 # VECMAtk Telco (24 October)
 
-## Agenda
+### Agenda (modified from default due to avalanche of tasks from previous meeting)
 1. Update on alpha users
 2. Go through the actions.
 3. AUC progress.
