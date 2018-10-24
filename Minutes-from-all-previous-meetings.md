@@ -7,7 +7,7 @@
 4. Katya's input / adding NAMD to FabSim3.
 5. Adding setup.py file for FabSim3.
 6. Coding practises and testing.
-7. AOB - PEP8 checker
+7. AOB - PEP8 checker: https://pypi.org/project/pytest-pep8/
 
 
 ## Notes
