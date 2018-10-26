@@ -10,7 +10,9 @@ This wiki is a project in progress, and more examples + troubleshooting tips sho
 
 [[FabSim3 Design Document]]
 
-## Development and testing process:
+## Development and testing process
+
+### Proposing changes to the code-base
 
 We use the [[Github Work Flow|https://guides.github.com/introduction/flow/]]. Here is a summary:
 
@@ -31,6 +33,8 @@ We use the [[Github Work Flow|https://guides.github.com/introduction/flow/]]. He
 `git push -u origin my_branch`
 
 5. Create a pull request and explain what you've done and why. Look under the "Pull Requests" tab in the main GitHub page.
+
+### Testing
 
 ## How to run the FabSim3 tests:
 Type
