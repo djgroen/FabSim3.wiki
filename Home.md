@@ -36,6 +36,8 @@ We use the [[Github Work Flow|https://guides.github.com/introduction/flow/]]. He
 
 ### Testing
 
-## How to run the FabSim3 tests:
+Tests go under test/ subdirectory. See examples in there. We use the [[py.test|https://docs.pytest.org/en/latest/]] framework which is very straightforward and does not require any boiler plate.
+
+#### How to run the FabSim3 tests:
 Type
 `python -m pytest tests/`
