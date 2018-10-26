@@ -24,7 +24,7 @@ We use the [[Github Work Flow|https://guides.github.com/introduction/flow/]]. He
 
 3. Commit changes to your branch.
 
-`git commit -am "A descriptive message of the changes I have just made"`
+`git commit -am "A descriptive message describing all the changes what I've done"`
 
 4. Push changes (either to your fork or to the main repository if you have access):
 
