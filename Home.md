@@ -10,7 +10,27 @@ This wiki is a project in progress, and more examples + troubleshooting tips sho
 
 [[FabSim3 Design Document]]
 
-[[Github Work Flow|https://guides.github.com/introduction/flow/]]
+## Development and testing process:
+
+We use the [[Github Work Flow|https://guides.github.com/introduction/flow/]]. Here is a summary:
+
+1. Clone the repository (if you don't have write access to the FabSIm3 repository fork it first and clone your fork instead):
+
+`git clone https://github.com/djgroen/FabSim3.git`
+
+2. Create a branch for your changes, name it descriptively:
+
+`git checkout -b my_branch`
+
+3. Commit changes to your branch.
+
+`git commit -am "A descriptive message of the changes I have just made"`
+
+4. Push changes (either to your fork or to the main repository if you have access):
+
+`git push -u origin my_branch`
+
+5. Create a pull request and explain what you've done and why. Look under the "Pull Requests" tab in the main GitHub page.
 
 ## How to run the FabSim3 tests:
 Type
