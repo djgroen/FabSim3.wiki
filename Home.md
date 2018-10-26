@@ -34,9 +34,17 @@ We use the [[Github Work Flow|https://guides.github.com/introduction/flow/]]. He
 
 5. Create a pull request and explain what you've done and why. Look under the "Pull Requests" tab in the main GitHub page.
 
+In order for your pull request to be accepted, all the tests have to pass. You will see a little checkmark next to your commit which indicates whether that is the case.
+
 ### Testing
 
-Tests go under test/ subdirectory. See examples in there. We use the [[py.test|https://docs.pytest.org/en/latest/]] framework which is very straightforward and does not require any boiler plate.
+Tests go under test/ subdirectory. See examples in there. We use the [[py.test|https://docs.pytest.org/en/latest/]] framework which is very straightforward and does not require any boiler plate. Here is a simple way to write a test:
+
+1. The files containing the test should be named test_modulename.py. If no such file exists for your module, create one.
+2. Inside the tests file the functions that correspond to one test should be named test_functioname.
+3. Test with the assert statement, e.g. assert(my_function(arguments) = results).
+
+The tests are automatically run by the travis continuous integration service.
 
 #### How to run the FabSim3 tests:
 Type
