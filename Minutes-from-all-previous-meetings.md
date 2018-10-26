@@ -17,7 +17,7 @@
 * Derek and Robbie to arrange meeting with Katya.
 * Derek and Robbie consider the setup/design of a NAMD plugin to address Katya's comments.
 * Maxime to make example for FabSim3 to perform data processing (define AUC).
-* Vytas to make a wiki page for establishing coding and testing practices. (highest prio)
+* ~~Vytas to make a wiki page for establishing coding and testing practices. (highest prio)~~
 * Vytas to introduce PEP8 checker, and fix the code accordingly. (high prio)
 * Vytas to contact Jalal about alpha user testing. (medium prio)
 * Vytas to raise a ticket for making a setup.py for FabSim3. (low prio)
