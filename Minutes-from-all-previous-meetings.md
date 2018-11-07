@@ -1,3 +1,46 @@
+# VECMAtk Telco (7 November)
+
+## Notes
+* Just to be clear. The next relevant VECMA meetings are Applications+UQ in Munich (28-29 Nov), consortium meeting in Munich (4 Dec) and V&V meeting at Brunel (10-11 Dec).
+
+## Actions (Deadline = date of next meeting)
+* Robin to enable use of FabSim3 on Carthesius.
+* Robbie to enhance FabMD plugin with Gromacs support, and raise design and technical matter as GitHub issues in the FabMD repository.
+ * Derek + UCL'ers to provide ideas and advice on the issues raised by Robbie.
+* Derek to remove FabGromacs plugin, in favour of using FabMD instead.
+* Derek to approach CWI for identifying an additional alpha user.
+* Derek to circulate multiscale review paper.
+* ALL to propose AUCs we wish to support for the M6 release. Candidates include:
+ * HMM-related AUC.
+ * 1 AUC from James
+ * 1 AUC from Katya
+ * 1 AUC from Diana
+ * Robin to nominate one AUC from IPP,CQI or UvA.
+* Vytas to contact Jalal about alpha user testing. (high prio)
+* Vytas to introduce PEP8 checker, and fix the code accordingly. (low prio)
+* Vytas to raise a ticket for making a setup.py for FabSim3. (low prio)
+
+### Actions for Alpha Users
+* Katya to draft an AUC (Robbie helps, may use ensemble_uq as a starting point)
+* James to draft an AUC (Derek helps, may be "emergent" from James' everyday use?)
+
+## Actions (unassigned)
+* Provide a document explaining the alpha user definition and processes.
+* Resolve major issues raised by Alpha users:
+ * Make example documentation more complete.
+ * Clearly articulate the selling points of FabSim3
+ * Katya's pending points (see minutes 17/18 October for details below):
+  * 2,3: to be addressed by Derek and Robbie (see action above about NAMD plugin).
+  * 4: to be addressed by Maxime. 
+
+## Decisions
+* CHANGE IN DECISION: All MD codes will be covered by a single "FabMD" plugin for the time being.
+* We will add one more alpha user (from one of the partners not involved yet) prior to the end of the year.
+* `Eye of VECMA` Dev team to be established, focusing on output visualization from ensemble runs & aiming to start in Feb 2019.
+
+## Goals
+* M6 release currently aimed for mid-December.
+
 # VECMAtk Telco (24 October)
 
 ### Agenda (modified from default due to avalanche of tasks from previous meeting)
