@@ -6,16 +6,16 @@
 ## Actions (Deadline = date of next meeting)
 * Robin to enable use of FabSim3 on Carthesius.
 * Robbie to enhance FabMD plugin with Gromacs support, and raise design and technical matter as GitHub issues in the FabMD repository.
- * Derek + UCL'ers to provide ideas and advice on the issues raised by Robbie.
+  * Derek + UCL'ers to provide ideas and advice on the issues raised by Robbie.
 * Derek to remove FabGromacs plugin, in favour of using FabMD instead.
 * Derek to approach CWI for identifying an additional alpha user.
 * Derek to circulate multiscale review paper.
 * ALL to propose AUCs we wish to support for the M6 release. Candidates include:
- * HMM-related AUC.
- * 1 AUC from James
- * 1 AUC from Katya
- * 1 AUC from Diana
- * Robin to nominate one AUC from IPP,CQI or UvA.
+  * HMM-related AUC.
+  * 1 AUC from James
+  * 1 AUC from Katya
+  * 1 AUC from Diana
+  * Robin to nominate one AUC from IPP,CQI or UvA.
 * Vytas to contact Jalal about alpha user testing. (high prio)
 * Vytas to introduce PEP8 checker, and fix the code accordingly. (low prio)
 * Vytas to raise a ticket for making a setup.py for FabSim3. (low prio)
@@ -27,11 +27,11 @@
 ## Actions (unassigned)
 * Provide a document explaining the alpha user definition and processes.
 * Resolve major issues raised by Alpha users:
- * Make example documentation more complete.
- * Clearly articulate the selling points of FabSim3
- * Katya's pending points (see minutes 17/18 October for details below):
-  * 2,3: to be addressed by Derek and Robbie (see action above about NAMD plugin).
-  * 4: to be addressed by Maxime. 
+  * Make example documentation more complete.
+  * Clearly articulate the selling points of FabSim3
+  * Katya's pending points (see minutes 17/18 October for details below):
+    * 2,3: to be addressed by Derek and Robbie (see action above about NAMD plugin).
+    * 4: to be addressed by Maxime. 
 
 ## Decisions
 * CHANGE IN DECISION: All MD codes will be covered by a single "FabMD" plugin for the time being.
