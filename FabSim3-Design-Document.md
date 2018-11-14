@@ -49,5 +49,5 @@ env.* variables in FabSim should prioritized as follows (bottom priority bottom,
 2. Defaults set in the FabSim command directly called on the command-line (e.g. a plugin-specific command).
 3. Defaults set in any FabSim command that is called underneath.
 4. Defaults that are loaded in by `deploy/machines.py`
-  4.1. Defaults loaded in through `machines_user.yml` 
-  4.2. Defaults loaded in through `machines.yml`
+    1. Defaults loaded in through `machines_user.yml` 
+    2. Defaults loaded in through `machines.yml`
