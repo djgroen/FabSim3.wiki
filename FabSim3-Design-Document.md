@@ -40,3 +40,14 @@ FabSim3 is structured around four building blocks, the base toolkit ('base/' dir
 * Hierarchical dependencies allowed.
 * May depend on other primitives, but not on backends, plugins or base.
 * Customization: Free to introduce new primitives, and mix and match existing ones. Strong requirement to avoid external dependencies and retain a strongly application-independent implementation for each primitive.
+
+## Hierarchy of FabSim variables and defaults
+
+### FabSim environment variables
+env.* variables in FabSim should prioritized as follows (bottom priority bottom, top priority top):
+1. Variables explicitly specified directly on the command-line (e.g. `cores` in `fab localhost dummy:dummy_test,cores=5`).
+2. Defaults set in the FabSim command directly called on the command-line (e.g. a plugin-specific command).
+3. Defaults set in any FabSim command that is called underneath.
+4. Defaults that are loaded in by `deploy/machines.py`
+4.a. Defaults loaded in through `machines_user.yml` 
+4.b. Defaults loaded in through `machines.yml`
