@@ -1,3 +1,30 @@
+# FabSim3 Dev Team Telco (21 November)
+
+## Notes
+* Next FabSim3 Dev Team telco will take place on Thursday December 6th at noon GMT (1PM CET).
+* The next relevant VECMA meetings are Applications+UQ in Munich (28-29 Nov), consortium meeting in Munich (4 Dec) and V&V meeting at Brunel (10-11 Dec).
+
+## Actions (Deadline = date of next meeting)
+* Robin to work with IPP people to clarify their AUCs, and split them if needed.
+* Robin and Derek to write a first version of the VECMAtk ICCS paper.
+* Robin to enable use of FabSim3 on Carthesius (#59).
+* Derek to incorporate ensemble sweep over directories (#53)
+* Derek to review the AUCs from Diana, aiming to support at least on them for M6.
+* Derek to pull in PEP8 changes.
+* Derek to remove FabGromacs plugin.
+* Robbie to add examples and documentation to FabMD.
+* Robbie and Vytautas to attempt to incorporate integration testing for FabMD (using the FabSim3 testing infrastructure).
+* Vytautas to create documentation for Alpha Users on the Wiki.
+* Vytautas to do code reviews and pull req merges.
+* James to submit a new AUC.
+
+## Actions (unassigned)
+* Make example documentation more complete.
+* Clearly articulate the selling points of FabSim3.
+
+## Decisions
+* Wouter Edeling from CWI likely to become the next alpha user, but not confirmed for M6 at this time.
+
 # VECMAtk Telco (7 November)
 
 ## Notes
@@ -15,7 +42,7 @@
   * 1 AUC from James
   * 1 AUC from Katya
   * 1 AUC from Diana
-  * Robin to nominate one AUC from IPP,CQI or UvA.
+  * Robin to nominate one AUC from IPP,CWI or UvA.
 * Vytas to contact Jalal about alpha user testing. (high prio)
 * Vytas to introduce PEP8 checker, and fix the code accordingly. (low prio)
 * Vytas to raise a ticket for making a setup.py for FabSim3. (low prio)
