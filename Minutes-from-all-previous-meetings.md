@@ -1,13 +1,16 @@
 # FabSim3 Dev Team Fast Telco (6 December)
 
+## Notes and Actions
 * Last ditch tasks towards M6 release:
-* EasyVVUQ: add Documentation, update alpha user questionnaire.
-* Robbie:write documentation for Gromacs / Carthesius stuff.
-* Derek: write documentation for ensemble execution.
-* Vytas: Vytautas to create documentation for Alpha Users on the Wiki.
-* Derek: Address additional AUCs for FabSim3.
-* Add someone from Brunel to EasyVVUQ dev team (Diana).
+  * EasyVVUQ: add Documentation, update alpha user questionnaire.
+  * Robbie:write documentation for Gromacs / Carthesius stuff.
+  * Derek: write documentation for ensemble execution.
+  * Vytas: Vytautas to create documentation for Alpha Users on the Wiki.
+  * Derek: Address additional AUCs for FabSim3.
+  * Add someone from Brunel to EasyVVUQ dev team (Diana).
 
+## Decision
+* In regards to Pilot job, we will seek to establish a two-pronged approach, using QCG Pilot and Radical Pilot as two complementing alternatives. This is to be worked out further in subsequent discussions.
 
 # FabSim3 Dev Team Telco (21 November)
 
