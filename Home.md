@@ -10,6 +10,8 @@ This wiki is a project in progress, and more examples + troubleshooting tips sho
 
 [[FabSim3 Design Document]]
 
+[[Instructions for Alpha Users]]
+
 ## Development and testing process
 
 ### Proposing changes to the code-base
