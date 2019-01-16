@@ -1,7 +1,8 @@
 # FabSim3 Dev Team Telco (16 February)
 
-## Notes
-* First telco since Dec 6th, due to winter break.
+## Decisions
+* FabSim3 will be fully open development going forward.
+* Bootcamp will take place on February 13-14th, venue TBC.
 
 ## Actions (descending priority)
 * Derek: Make repo public.
@@ -17,13 +18,12 @@
 * Robin/Robbie: check other req.
 * ALL: examine AUCs, and attempt to address additional AUCs if time permits.
 
-## Decisions
-* FabSim3 will be fully open development going forward.
-* Bootcamp will take place on February 13-14th, venue TBC.
-
 ## Goals
 * ICCS paper deadline: submittable version by 26-1-2019.
 * VECMAtk M9 release date: mid March 2019.
+
+## Notes
+* First telco since Dec 6th, due to winter break.
 
 # FabSim3 Dev Team Fast Telco (6 December)
 
