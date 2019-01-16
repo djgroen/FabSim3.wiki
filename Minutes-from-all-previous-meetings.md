@@ -1,3 +1,30 @@
+# FabSim3 Dev Team Telco (16 February)
+
+## Notes
+* First telco since Dec 6th, due to winter break.
+
+## Actions (descending priority)
+* Derek: Make repo public.
+* Derek: ask Xuanye for an alpha user reminder e-mail.
+* ALL: contribute to ICCS paper as requested by Robin and Dave.
+* ALL: prod alpha users to give their feedback, if they have not done so by 17-1-2019.
+* Derek: clarify exact venue for bootcamp.
+* Hamid: do the other local arrangements for the bootcamp (e.g. room-booking, dinner arrangement, logistics e-mail). Derek will provide input as needed.
+* ALL: arrange attendance for bootcamp, once the venue is known.
+* Robbie + Derek: Make FabSim3 work with different SSH ports.
+* ALL: work on existing FabSim3 issues, and finalize/close them where possible.
+* Vytautas: check pull req.
+* Robin/Robbie: check other req.
+* ALL: examine AUCs, and attempt to address additional AUCs if time permits.
+
+## Decisions
+* FabSim3 will be fully open development going forward.
+* Bootcamp will take place on February 13-14th, venue TBC.
+
+## Goals
+* ICCS paper deadline: submittable version by 26-1-2019.
+* VECMAtk M9 release date: mid March 2019.
+
 # FabSim3 Dev Team Fast Telco (6 December)
 
 ## Notes and Actions
