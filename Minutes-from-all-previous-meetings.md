@@ -1,4 +1,30 @@
-# FabSim3 Dev Team Telco (16 February)
+# FabSim3 Dev Team Telco (16 January)
+
+## Decisions
+* Internal Bootcamp will take place on February 13-14th, venue at Brunel. Priority will be to address AUCs.
+* Vytautas (core) and Robbie (user/integration support) will shift some of their effort to support EasyVVUQ development.
+* M9 release to be done by Hamid + Robin and/or Dave (Derek has a very high teaching load in this period).
+* Alpha user feedback will be incorporated from mid February onwards. 
+
+## Actions (descending priority)
+* Hamid: complete and document QCG - FabSim integration (`fab qcg submit_job`).
+* Hamid: document containerization for users. 
+* Hamid: Lead D3.1 writeup
+* Hamid: create install script for QCG client.
+  * Derek: test this.
+* Derek and Robin: Lead ICCS paper writeup. Send an updated version to Peter on February 6th.
+* ALL: respond promptly to requests for the ICCS paper and D3.1.
+* Derek: document release procedure.
+* Robin: prepare boot camp.
+* Robbie: Think about what additional functionalities he would like to see in FabSim3 on the short term.
+
+## Goals
+* ICCS paper deadline: submittable version by 26-1-2019.
+* VECMAtk M9 release date: mid March 2019.
+
+## Notes
+
+# FabSim3 Dev Team Telco (16 January)
 
 ## Decisions
 * FabSim3 will be fully open development going forward.
