@@ -1,4 +1,4 @@
-# FabSim3 Dev Team Telco (16 January)
+# FabSim3 Dev Team Telco (30 January)
 
 ## Decisions
 * Internal Bootcamp will take place on February 13-14th, venue at Brunel. Priority will be to address AUCs.
