@@ -39,8 +39,18 @@ We use the [[Github Work Flow|https://guides.github.com/introduction/flow/]]. He
 In order for your pull request to be accepted, all the tests have to pass. You will see a little checkmark next to your commit which indicates whether that is the case.
 
 ### Using autopep8
-`autopep8 <python file> --select=E101,E121 --in-place`
+* #### installing autopep8
+ `pip install autopep8`
 
+* #### Using autopep8
+1. ##### To modify a file in place
+`autopep8 --in-place <filename>`
+
+2. ##### To apply for all files in your project (recursively)
+
+`autopep8 --in-place --recursive .`
+or
+`find . -name '*.py' -exec autopep8 --in-place '{}' \;`
 ### Testing
 
 Tests go under test/ subdirectory. See examples in there. We use the [[py.test|https://docs.pytest.org/en/latest/]] framework which is very straightforward and does not require any boiler plate. Here is a simple way to write a test:
