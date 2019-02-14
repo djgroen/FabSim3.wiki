@@ -42,15 +42,18 @@ In order for your pull request to be accepted, all the tests have to pass. You w
 * #### installing autopep8
  `pip install autopep8`
 
-* #### Using autopep8
-1. ##### To modify a file in place
+* #### To modify a file in place
 `autopep8 --in-place <filename>`
 
-2. ##### To apply for all files in your project (recursively)
+* #### To apply for all files in your project (recursively)
 
-`autopep8 --in-place --recursive .`
+1. `autopep8 --in-place --recursive .`
+
+
 or
-`find . -name '*.py' -exec autopep8 --in-place '{}' \;`
+
+
+2. `find . -name '*.py' -exec autopep8 --in-place '{}' \;`
 ### Testing
 
 Tests go under test/ subdirectory. See examples in there. We use the [[py.test|https://docs.pytest.org/en/latest/]] framework which is very straightforward and does not require any boiler plate. Here is a simple way to write a test:
