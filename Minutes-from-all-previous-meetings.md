@@ -1,3 +1,21 @@
+# FabSim3 Dev Team Telco (26 February)
+## Decisions
+
+## Actions
+* Hamid : check github issues and close where possible
+* Hamid : create a Slack group for FabSim Dev internal communication
+* Vytautas : Test FabSim3 Docker and Singularity image files, report any issue or suggestion on them to Hamid
+* Derek : Documents steps needed to do M9 release ( ask Xuanye to review)
+* Robert : Check alpha users feedback and raise urgent fixes
+* Robbie : appoint release coordinator @UCL
+
+## Goals
+* VECMAtk Software M9 release to be done on March **14th** 
+
+## Notes
+* Direct invitation for future event  
+* Next Meeting : March 6th @ 12:45
+
 # FabSim3 Dev Team Telco (30 January)
 
 ## Decisions
