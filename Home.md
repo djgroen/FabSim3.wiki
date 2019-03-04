@@ -2,15 +2,21 @@ This is the wiki for FabSim3.
 
 This wiki is a project in progress, and more examples + troubleshooting tips should be added here over time.
 
+### For the users
+
+[[Instructions for Alpha Users]]
+
+[[Troubleshooting FabSim3]]
+
+### For the Dev Team
+
 [[Agenda for every dev team meeting]]
 
 [[Minutes from all previous meetings]]
 
-[[Troubleshooting FabSim3]]
-
 [[FabSim3 Design Document]]
 
-[[Instructions for Alpha Users]]
+[[VECMAtk Release Task List]]
 
 ## Development and testing process
 
