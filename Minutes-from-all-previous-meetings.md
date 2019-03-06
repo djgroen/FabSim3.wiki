@@ -1,3 +1,20 @@
+# FabSim3 Dev Team Telco (6 March)
+## Decisions
+
+## Actions
+* Hamid: check github issues and close where possible.
+* Hamid: Write release notes for each component, using the format adopted for previous releases and cross-linking to other component releases. For an example, see here: https://github.com/djgroen/FabSim3/releases/tag/v0.6 .
+* Vytautas: Test FabSim3 Docker and Singularity image files, report any issue or suggestion on them to Hamid
+* Robert: Contact PSNC about QCG inclusion in release
+* Robert: Update Alpha User Questionnaire on Google Drive. Please reorganize it rather than just extend it, as all users should be able to test the toolkit in a short time span. 
+* Xuanye and Peter: Circulate a release pre-announcement e-mail across the consortium, using the format used for previous releases.
+* Derek: Check documentation.
+
+## Goals
+* VECMAtk Software M9 release to be done on March **14th** 
+
+## Notes
+
 # FabSim3 Dev Team Telco (26 February)
 ## Decisions
 
