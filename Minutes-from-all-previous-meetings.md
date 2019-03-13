@@ -1,3 +1,21 @@
+# FabSim3 Dev Team Telco (13 March)
+## Decisions
+
+## Actions
+* Hamid and Robbie: Coordinate and do M9 release
+* All: check and fix documentation where possible.
+* Robbie: add EasyVVUQ notes to Release Notes.
+* Robbie + Hamid: ensure links to release are present on vecma-project GitHub and VECMA wiki.
+* Hamid: Tag M9 FabSim3 release (v0.9).
+* Robin: Tag M9 EasyVVUQ release.
+* Peter + Xuanye: Announce M9 release and alpha testing questionnaire.
+
+## Goals
+* VECMAtk Software M9 release to be done tomorrow.
+
+## Notes
+
+
 # FabSim3 Dev Team Telco (6 March)
 ## Decisions
 
