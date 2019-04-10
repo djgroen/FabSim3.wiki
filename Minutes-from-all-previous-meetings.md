@@ -1,3 +1,31 @@
+# FabSim3 Dev Team Telco (10 April)
+## Decisions
+* Static QCG Pilot Job Manager support officially planned for M12.
+* Support for dynamic HMM pilot job scenario to be discussed, and in consideration.
+* Need strong docs+examples for M9 functionalities and UQP examples.
+* Will focus on 4 examples for end-to-end tutorials: IPP 1D example, FabFlee example, Stoch. Collocation, FabMD+EasyVVUQ.
+* 50/50 effort on tech dev and documentation effort for M12 release.
+* Next meeting: May 1st
+
+## Actions
+* Derek: Update procedure to ensure a-user questionnaire is duplicated, and clarify description for alpha users.
+* Hamid: Circulate installation documentation for QCG Client using Singularity.
+  * All: Check this and form an opinion as to how widely we want to promote this approach.
+* Vytas: Prototype integration of FabSim3 with DASK Job Queue.
+* Nicholas: Test out EasyVVUQ and other VECMAtk components, and raised detailed documentation requests where gaps are found.
+* Robin: Design end-to-end tutorial for Jalal's use case (with Jalal).
+* Hamid + Derek: Design end-to-end tutorial for FabFlee.
+* Derek + Wouter(?): Design end-to-end tutorial for SC example.
+* Robbie: Design end-to-end tutorial for FabMD + EasyVVUQ.
+* Derek and Xuanye: Plan M12 release web page with Hugh, and propose solution to the difficulties alpha users have in finding the right documentation (e.g. curating it on a single web page).
+* Derek: Revise and submit VECMAtk paper.
+* Nicolas + Hamid: Establish mechanisms to automate the installation of PJM on remote machines.
+
+## Goals
+* VECMAtk Software M12 release June ~14th.
+
+## Notes
+
 # FabSim3 Dev Team Telco (27 March)
 ## Decisions
 * Static QCG Pilot Job Manager support officially planned for M12.
