@@ -1,0 +1,8 @@
+# Refugee movement modelling (FabFlee example)
+
+We will focus on the Mali scenario, which recently has been ported to be used with CSV files. The tutorial will encompass the following aspects:
+
+1. Running a single validation test, and plotting the result.
+2. Running an ensemble simulation, varying a single parameter, and obtaining the change of error over the spectrum.
+3. Running a test cyclic multiscale ensemble simulation, varying the number of refugees that are emerging from the microscale model (non-intrusive UQ).
+4 (optional). Running an ensemble validation simulation, using a trivial model for uncertainty on the input data.
