@@ -16,7 +16,7 @@ This wiki is a project in progress, and more examples + troubleshooting tips sho
 
 [[FabSim3 Design Document]]
 
-[[FabSim3 Example Scenarios]]
+[[VECMAtk Example Scenarios]]
 
 [[VECMAtk Release Task List]]
 
