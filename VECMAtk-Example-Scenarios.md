@@ -1,4 +1,5 @@
 # Refugee movement modelling (FabFlee example)
+* Team: Derek, Hamid, Robin
 
 We will focus on the Mali scenario, which recently has been ported to be used with CSV files. The tutorial will encompass the following aspects:
 
@@ -8,6 +9,7 @@ We will focus on the Mali scenario, which recently has been ported to be used wi
 4. (optional). Running an ensemble validation simulation, using a trivial model for uncertainty on the input data.
 
 # End-to-end FabMD + EasyVVUQ example
+* Team: Robbie, Robin, Derek
 
 Running a typical ensemble of simulations using LAMMPS.
 
@@ -15,3 +17,9 @@ Running a typical ensemble of simulations using LAMMPS.
 2. EasyVVUQ to create an ensemble of starting configurations, by changing the initial atomic velocities
 3. Short LAMMPS run to calculate solvent-peptide interaction energy
 4. EasyVVUQ aggregate energies, calculate average and variance, (plot?)
+
+# End-to-end Fusion example
+* Team: Robin, Jalal, Dave, Bartek
+
+# End-to-end FabUQCampaign example
+* Derek, Wouter, Dave
