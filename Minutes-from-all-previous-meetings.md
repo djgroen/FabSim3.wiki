@@ -1,3 +1,26 @@
+# FabSim3 Dev Team Telco (15 May)
+## Decisions
+* Static QCG Pilot Job Manager support officially planned for M12.
+* * Will focus on 4 examples for end-to-end tutorials: Fusion, migration, materials and ocean modelling.
+* Derek = tutorial manager, Hamid+Robin are code managers, Vytautas will be testing czar as before.
+
+## Actions
+* Hamid: Circulate installation documentation for QCG Client + FabSim3 using Singularity.
+  * All: Check this and form an opinion as to how widely we want to promote this approach.
+* Derek: Draft end-to-end tutorial for SC example.
+* Robbie: Draft end-to-end tutorial for FabMD + EasyVVUQ.
+* Hamid: Test mechanisms to automate the installation of PJM on remote machines.
+* Derek and Hamid: update alpha user questionnaire.
+* Vytautas: flag up requests for additional essential tests. Make integration tests for tutorials where the draft has been made.
+
+## Goals
+* VECMAtk Software M12 release June 13th.
+
+## Notes
+* Vytas: Prototype integration of FabSim3 with DASK Job Queue. -> pushed back to after M12.
+* Draft M12 release task list can be found here: https://github.com/djgroen/FabSim3/wiki/VECMAtk-Release-Task-List
+
+
 # FabSim3 Dev Team Telco (1 May)
 ## Decisions
 * Static QCG Pilot Job Manager support officially planned for M12.
