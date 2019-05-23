@@ -15,6 +15,7 @@ This applies to EasyVVUQ, FabSim3, QCG-Client, QCG-PJM and QCG-Now
 4. Is it abundantly clear to users which version should be obtained? 
 5. Do the developers clearly describe the limitations of this pre-release, as compared to the main one?
 6. Did the developers of this component ensure that the questions that matter to them are in the alpha user questionnaire?
+7. Does the component have a logo?
 
 # Alpha user questionnaire
 1. Has everyone checked the questionnaire?
