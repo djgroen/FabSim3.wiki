@@ -20,6 +20,8 @@ This wiki is a project in progress, and more examples + troubleshooting tips sho
 
 [[VECMAtk Release Task List]]
 
+[[Checklist for the VECMAtk Pre-release]]
+
 ## Development and testing process
 
 ### Proposing changes to the code-base
