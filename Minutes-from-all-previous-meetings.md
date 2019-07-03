@@ -1,7 +1,22 @@
+# FabSim3 Dev Team Telco (3 July)
+## Decisions for the M15 release
+* We want:
+  * More complete integration tests.
+  * Controllable verbosity (using the Logger module).
+  * to support a new plugin (alya).
+  * develop a better Python interface for launching FabSim commands.
+  * better test and streamline the pilot job implementation.
+  * improve the performance / scalability for ensemble and pilot job executions.
+  * to organize a Hackathon to boost plugin and core development.
+
+## Tasks
+* Derek to raise GitHub issues in line with the M15 ambitions above.
+* Nicholas to create an issue focused on the scalability improvements.
+
 # FabSim3 Dev Team Telco (15 May)
 ## Decisions
 * Static QCG Pilot Job Manager support officially planned for M12.
-* * Will focus on 4 examples for end-to-end tutorials: Fusion, migration, materials and ocean modelling.
+  * Will focus on 4 examples for end-to-end tutorials: Fusion, migration, materials and ocean modelling.
 * Derek = tutorial manager, Hamid+Robin are code managers, Vytautas will be testing czar as before.
 
 ## Actions
