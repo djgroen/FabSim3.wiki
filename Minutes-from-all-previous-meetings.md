@@ -1,3 +1,15 @@
+# FabSim3 Dev Team Telco (17 July)
+* Decision:
+  * adding new tests for FabSim3 with Travis-CI (asked Vytautas).
+
+## Tasks
+* Nicolas : check the PilotJob installation with Python3.7.3 on remote machine.
+* Hamid : Circulate an email about the Hackathon to all FabSim3, QCG, and EasyVVUQ dev teams, the main idea is to see who will be interested to join, and what should be focused on this Hackathon.
+* Hamid : develop the first version of the Logger module for FabSim3, ask Derek to test it
+* Hamid & Derek : clarify the interface type for launching FabSim commands (issue#127), should be like the CMake GUI (for that, we can use these libraries : npyscreen,  curses, Urwid) or using the Python GUI Frameworks (such as Kivy, Pyforms, PyQt, PyGUI, wxPython)
+
+
+
 # FabSim3 Dev Team Telco (3 July)
 ## Decisions for the M15 release
 * We want:
