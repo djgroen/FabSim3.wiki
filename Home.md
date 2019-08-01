@@ -67,6 +67,9 @@ or
 
 * #### [Check your code for PEP8 requirements](http://pep8online.com/)
 
+* #### To automatically perform some PEP8 related fixes:
+`autopep8 --in-place --aggressive --max-line-length=79 <file_input>`
+
 ### Testing
 
 Tests go under test/ subdirectory. See examples in there. We use the [[py.test|https://docs.pytest.org/en/latest/]] framework which is very straightforward and does not require any boiler plate. Here is a simple way to write a test:
