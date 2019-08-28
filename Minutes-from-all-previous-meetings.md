@@ -1,3 +1,27 @@
+# FabSim3 Dev Team Telco (14 August)
+
+
+* Hamid : Report on FabSim3 progress
+* Robin : Report on EasyVVUQ progress
+* update on FabSim3 functionalities
+  * progress report by Hamid
+
+* update on EasyVVUQ functionalities
+  * progress report by Robin
+  * the sampling and DB issues with large number of samples is already solved
+  * Jalal : working on benchmark testing : monte carlo approach
+
+### Decisions for the M15 release
+* #### The alpha user questionnaire
+    *  update the current tutorials according the current status of software and application
+    *  add new sections/tests for each tutorial where is applicable based on the new functionalities
+* #### VECMA tutorials
+    *  Robin : there are 3 additional tutorials for EasyVVUQ, currently located in the sub-branches and they will be added into the main branch after 
+* #### M15 pre-release
+    *  add migration application tutorial based on EasyVVUQ+FabSim3 integration
+    * do we have new applications, and should be added in the VECMAtk tutorials ?? e.g., Migration app + EasyVVUQ
+
+
 # FabSim3 Dev Team Telco (17 July)
 * Decision:
   * adding new tests for FabSim3 with Travis-CI (asked Vytautas).
