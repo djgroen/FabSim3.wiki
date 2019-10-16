@@ -2,11 +2,11 @@
 
 * First Telco with Derek and Nicolas (Hamid in holliday)
 
-* Nicolas : Prensation of the first draft of the Roadmap
+* Nicolas : Presensation of the first draft of the Roadmap
 
-* Derek and Hamid suggest "Easy wins" improvements ( [Issue 156](https://github.com/djgroen/FabSim3/issues/156]) )
+* Derek and Hamid suggest "Easy wins" improvements ( [Issue 156](https://github.com/djgroen/FabSim3/issues/156]), .. )
 
-* Creation of the "final" Roadmap (link roadmap)
+* Creation of the "final" [Roadmap](https://github.com/djgroen/FabSim3/wiki/Roadmap)
 
 
 ## Tasks
