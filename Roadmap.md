@@ -12,7 +12,7 @@
     * Remove unnecessary time.sleep()
     * etc.
 
-3. 
+3. Rsync study
 
 4. Parallelization of the job management
 
