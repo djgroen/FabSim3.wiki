@@ -1,3 +1,19 @@
+# FabSim3 Dev Team Telco (21 October)
+* Diana : Report on FabFlee integration with EasyVVUQ
+* Hamid : Report on FabSim3 scalability 
+* update on EasyVVUQ functionalities by Jalal:
+	* Resolve some issues raised  by Jalal : thanks for QCG team 
+	* there are some issue with working directories when you submit parallel QCGPG+EasyVVUQ jobs, Jalal raised an issue for that
+	* working on more tests using fusion model with more samples
+	* reports on collaboration with Jonathan from Chaospy (Toolbox for performing uncertainty quantification)
+ 
+
+* Tasks :
+	* Hamid : asked  Stan Pamela about his application progress
+
+
+
+
 # FabSim3 Dev Team Telco (14 August)
 
 
