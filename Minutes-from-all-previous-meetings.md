@@ -1,3 +1,23 @@
+# FabSim3 Dev Team Telco (4 November)
+* Nicolas : 
+	* reports on improving the scalability for ensemble jobs
+	* new job submission strategy by multi-thread parallelization
+	* change local thread variable for handling temporary folder
+	* speed up depends on number of thread
+	* issue : 8 threads ssh problem on VM 
+* Vytautas :
+	* suggest to nicolas use Dask campain for parallization
+	* FabSim3 integration with Dask
+	* EasyVVUQ+Dask uses interactive job submission with open ssh tunel 
+	* suggestion on using [sphinx-apidoc](https://www.sphinx-doc.org/en/master/man/sphinx-apidoc.html) for EasyVVUQ/FabSim3 documentation  
+ 
+* Hamid : 
+	* Stan Pamela confirm that he will start implementing his application with VECMA
+	* reports on FabSim3 current development
+* Tasks :
+	* Nicolas : run large scale tests 
+
+
 # FabSim3 Dev Team Telco (21 October)
 * Diana : Report on FabFlee integration with EasyVVUQ
 * Hamid : Report on FabSim3 scalability 
