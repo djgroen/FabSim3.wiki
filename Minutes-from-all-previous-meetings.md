@@ -1,3 +1,28 @@
+# FabSim3 Dev Team Telco (18 November)
+
+### Decisions
+* Robbin : 
+	* works on application papers
+
+* Vytautas : dicuss about Dask
+	* implementation assumption : run continuously, should not be interrupted
+	* restriction : firewall between compute node and login node
+
+* Derek :
+	* discuss on Dask integration with QCG-PJ
+	* FabSim+Dask integration for VECMA and HiDALGO context
+	* EasyVVUQ : working on small projects until M18, two main developer will leave the project (david left, Robbin will leave until Jan 2020)
+
+* Nicolas : 
+	* presents slides on FabSim3 scalability
+	* issues :
+       	* some jobs in parallel mode did not submitted on the remote machine
+       	* scalability decrease with 1,000 samples
+
+### Actions:
+* For M18 : find an alternative solution for evasyVVUQ development
+
+
 # FabSim3 Dev Team Telco (4 November)
 * Nicolas : 
 	* reports on improving the scalability for ensemble jobs
@@ -79,7 +104,7 @@
   * develop a better Python interface for launching FabSim commands.
   * better test and streamline the pilot job implementation.
   * improve the performance / scalability for ensemble and pilot job executions.
-  * to organize a Hackathon to boost plugin and core development.
+  * to organize a Hackathon to boost plugin andpresents slides on FabSim3 scalability core development.
 
 ## Tasks
 * Derek to raise GitHub issues in line with the M15 ambitions above.
