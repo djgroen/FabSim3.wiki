@@ -2,7 +2,12 @@
 
 This document describes the tasks required to perform a VECMAtk release.
 
-# Release tasks for M12 major release
+NOTE: some tools need to be released 4 days earlier, as other tools will need to have up-to-date versions to complete their testing. The tools that need to be released earlier include:
+* MUSCLE3
+* QCG-PilotJob
+* EasyVVUQ
+
+# Release tasks for each major release
 
 May 1st:
 * Appoint tutorial manager: Derek.
