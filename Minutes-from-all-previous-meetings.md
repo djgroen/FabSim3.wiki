@@ -1,3 +1,61 @@
+# FabSim3 Dev Team Telco (27 January)
+
+### Reports
+
+* EasyVVUQ :
+	* jupyter notebook example for EasyVVUQ
+	* share it with WP3 or Vecma all
+	* resolve bugs/issues on EasyVVUQ
+	* surrogate model for EasyVVUQ
+
+* FabSim3 :
+	* Turing workshop tutorial
+	* FabSim3 plugin for fabmogp
+
+* alpha user feedback :
+	* 11 responses
+	* most users install and use applications
+ 
+### Decisions
+* use Cisco Webex as defult platform for meetings
+* FabSim3 papder : Hamid & Derek
+* Poznan Hackathon :
+	* prepare technical M18 review
+	* discuss on M18 review structure
+
+* M18 review :
+	* prepare 1/2 applications for demonstration 
+	* 4 main tutorials : 30 minutes for each app 
+	* Migration app : highlight validation  
+	* Fusion app : highlight integration with EasyVVUQ
+
+# FabSim3 Dev Team Telco (13 January)
+### Reports
+* Jalal :
+	* reports on new features added to EasyVVUQ
+* Hamid & Derek:
+	* reports on FabSim3 
+* All :
+	* discuss on Poznan Hackathon 12-14 February 2020
+
+### Decisions
+* Derek :
+	* the technical session on Turing workshop : Derek
+
+# FabSim3 Dev Team Telco (2 December)
+### Reports
+* Nicolas :
+	* Resolve some issues
+	* Updates the FabSim3 repo with last changes
+	* Hamid : Fix PEP8 issues
+
+### Decisions for the M18 release
+* FabSim3 M18 release manager : Hamid
+* EasyVVUQ M18 release manager : Robbin
+* QCG M18 release manager : Tomek
+* Update VECMA website : Xuanye
+* Update user questionnaire : Derek
+
 # FabSim3 Dev Team Telco (18 November)
 
 ### Decisions
