@@ -90,3 +90,13 @@ The tests are automatically run by the travis continuous integration service.
 #### How to run the FabSim3 tests:
 Type
 `python -m pytest tests/`
+
+### Notes for Installation Testing
+
+When testing installation scripts, both remote and local, make sure you test:
+
+1. Yourself.
+2. Yourself, twice in a row (to make sure cleanup is done consistently).
+3. A colleague.
+4. A colleague, twice in a row.
+5. A colleague using a different platform (Apple if you're using Linux or vice versa).
