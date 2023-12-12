@@ -18,13 +18,6 @@ This wiki is a project in progress, and more examples + troubleshooting tips sho
 
 [[Checklist for the VECMAtk Pre-release]]
 
-
-### For the Scalability Dev Team
-
-[[Agenda for every scalability dev team meeting]]
-
-[[Roadmap]]
-
 ## Development and testing process
 
 ### Proposing changes to the code-base
