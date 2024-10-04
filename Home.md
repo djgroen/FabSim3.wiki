@@ -10,13 +10,9 @@ This wiki is a project in progress, and more examples + troubleshooting tips sho
 
 ### For the Dev Team
 
+[[Developer tips]]
+
 [[FabSim3 Design Document]]
-
-[[VECMAtk Example Scenarios]]
-
-[[VECMAtk Release Task List]]
-
-[[Checklist for the VECMAtk Pre-release]]
 
 ## Development and testing process
 
